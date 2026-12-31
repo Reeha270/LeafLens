@@ -1,4 +1,7 @@
 # LeafLens — Plant Leaf Disease Detection
+## 🌐 Live Demo
+
+Try LeafLens here: https://leaflens-wsv7sma8agvnkun9b8ggm6.streamlit.app/
 Windows: use Python 3.12 (64-bit). Open this folder in VS Code and run:
 
     py -3.12 -m venv .venv
