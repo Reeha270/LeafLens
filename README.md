@@ -15,3 +15,18 @@ Model: https://huggingface.co/Nefflymicn/PlantVillage-plant-disease-detection (A
 For viva: RGB image -> resize to model input -> EfficientNet preprocessing -> CNN inference -> highest probability -> class label -> care lookup. The care lookup is not AI. The CNN is pretrained by the credited publisher.
 
 Verification: source syntax checked; actual TensorFlow inference and browser rendering must be tested locally after model download.
+## 🙌 Model Acknowledgement
+
+LeafLens uses a pretrained EfficientNet model.
+
+- Model: PlantVillage Plant Disease Detection
+- Source: [Hugging Face Model Repository](https://huggingface.co/Nefflymicn/PlantVillage-plant-disease-detection)
+- Dataset: PlantVillage
+- Model licence: Apache 2.0
+
+The pretrained model was integrated into LeafLens.
+The application interface, image-processing workflow
+and result presentation were developed for this project.
+
+Predictions are educational and should not replace
+professional agricultural diagnosis.
